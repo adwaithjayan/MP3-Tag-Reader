@@ -1,14 +1,3 @@
-/*
- * Name        : ADWAITH JAYAN
- * ID          : 26022_028
- * Project     : MP3 Tag Reader and Editor
- * Description : A command-line application written in C to read
- *               and edit ID3v2.3 metadata of MP3 files, such as
- *               title, artist, album, year, genre and track number.
- *               The edited metadata is saved in a separate MP3 file
- *               without modifying the original file or audio data.
- */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
